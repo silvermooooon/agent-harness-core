@@ -1,0 +1,21 @@
+{
+	"name": "schema",
+	"layer": 0,
+	"repoGroup": "core",
+	"description": "Zero-dependency JSON Schema builders, coercion, and eval-free validation",
+	"internalDeps": [],
+	"externalDeps": {},
+	"devDeps": {},
+	"allowNodeBuiltins": false,
+	"allowDynamicImports": false,
+	"exports": {
+		"./schema": {
+			"types": "./dist/schema/src/index.d.ts",
+			"import": "./dist/schema/src/index.js"
+		},
+		"./schema/formats": {
+			"types": "./dist/schema/src/formats/index.d.ts",
+			"import": "./dist/schema/src/formats/index.js"
+		}
+	}
+}

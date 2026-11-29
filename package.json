@@ -1,0 +1,62 @@
+{
+	"name": "agent-harness-core",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": {
+			"types": "./dist/agent/src/index.d.ts",
+			"import": "./dist/agent/src/index.js"
+		},
+		"./agent": {
+			"types": "./dist/agent/src/index.d.ts",
+			"import": "./dist/agent/src/index.js"
+		},
+		"./ai": {
+			"types": "./dist/ai/src/index.d.ts",
+			"import": "./dist/ai/src/index.js"
+		},
+		"./ai/compat": {
+			"types": "./dist/ai/src/compat.d.ts",
+			"import": "./dist/ai/src/compat.js"
+		},
+		"./ai/providers/all": {
+			"types": "./dist/ai/src/providers/all.d.ts",
+			"import": "./dist/ai/src/providers/all.js"
+		},
+		"./ai/providers/azure": {
+			"types": "./dist/ai/src/providers/azure.d.ts",
+			"import": "./dist/ai/src/providers/azure.js"
+		},
+		"./ai/providers/openai": {
+			"types": "./dist/ai/src/providers/openai.d.ts",
+			"import": "./dist/ai/src/providers/openai.js"
+		},
+		"./schema": {
+			"types": "./dist/schema/src/index.d.ts",
+			"import": "./dist/schema/src/index.js"
+		},
+		"./schema/formats": {
+			"types": "./dist/schema/src/formats/index.d.ts",
+			"import": "./dist/schema/src/formats/index.js"
+		},
+		"./telemetry": {
+			"types": "./dist/telemetry/src/index.d.ts",
+			"import": "./dist/telemetry/src/index.js"
+		}
+	},
+	"scripts": {
+		"typecheck": "tsc --noEmit",
+		"check:layers": "node scripts/check-layering.mjs",
+		"check": "npm run typecheck && npm run check:layers",
+		"build": "tsc",
+		"clean": "rm -rf dist"
+	},
+	"dependencies": {
+		"openai": "7.59.0"
+	},
+	"devDependencies": {
+		"@types/node": "22.19.19",
+		"typescript": "5.9.3"
+	}
+}

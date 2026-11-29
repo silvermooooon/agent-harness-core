@@ -1,0 +1,35 @@
+{
+	"name": "ai",
+	"layer": 1,
+	"repoGroup": "core",
+	"description": "OpenAI and Azure OpenAI streaming adapters, transcript normalization, and model registries",
+	"internalDeps": ["schema", "telemetry"],
+	"externalDeps": {
+		"openai": "7.59.0"
+	},
+	"devDeps": {},
+	"allowNodeBuiltins": true,
+	"allowDynamicImports": true,
+	"exports": {
+		"./ai": {
+			"types": "./dist/ai/src/index.d.ts",
+			"import": "./dist/ai/src/index.js"
+		},
+		"./ai/compat": {
+			"types": "./dist/ai/src/compat.d.ts",
+			"import": "./dist/ai/src/compat.js"
+		},
+		"./ai/providers/openai": {
+			"types": "./dist/ai/src/providers/openai.d.ts",
+			"import": "./dist/ai/src/providers/openai.js"
+		},
+		"./ai/providers/azure": {
+			"types": "./dist/ai/src/providers/azure.d.ts",
+			"import": "./dist/ai/src/providers/azure.js"
+		},
+		"./ai/providers/all": {
+			"types": "./dist/ai/src/providers/all.d.ts",
+			"import": "./dist/ai/src/providers/all.js"
+		}
+	}
+}

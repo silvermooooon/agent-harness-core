@@ -1,0 +1,17 @@
+{
+	"name": "telemetry",
+	"layer": 0,
+	"repoGroup": "core",
+	"description": "Zero-dependency span, propagation, and metrics abstraction contracts",
+	"internalDeps": [],
+	"externalDeps": {},
+	"devDeps": {},
+	"allowNodeBuiltins": false,
+	"allowDynamicImports": false,
+	"exports": {
+		"./telemetry": {
+			"types": "./dist/telemetry/src/index.d.ts",
+			"import": "./dist/telemetry/src/index.js"
+		}
+	}
+}

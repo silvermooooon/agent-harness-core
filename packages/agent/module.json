@@ -1,0 +1,21 @@
+{
+	"name": "agent",
+	"layer": 1,
+	"repoGroup": "core",
+	"description": "Pure in-memory Agent and runAgentLoop execution engine",
+	"internalDeps": ["ai", "schema", "telemetry"],
+	"externalDeps": {},
+	"devDeps": {},
+	"allowNodeBuiltins": true,
+	"allowDynamicImports": false,
+	"exports": {
+		".": {
+			"types": "./dist/agent/src/index.d.ts",
+			"import": "./dist/agent/src/index.js"
+		},
+		"./agent": {
+			"types": "./dist/agent/src/index.d.ts",
+			"import": "./dist/agent/src/index.js"
+		}
+	}
+}
